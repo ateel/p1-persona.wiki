@@ -27,4 +27,23 @@
 28. Gardener
 29. Mythology Nut
 30. Employee
-31. 
+31. Pet Owner
+32. Nesh (Constantly Cold or Sensitive to the Cold)
+33. Perfectionist
+34. Steampunk Appreciator
+35. Old Soul
+36. Traveler
+37. Somewhat Bilingual
+38. Family Oriented
+39. Problem Solver
+40. Listener
+41. Fan of Scary Movies
+42. Tom-boy
+43. Sleep Deprived Person
+44. Night Owl
+45. Friend
+46. Couch Potato
+47. Day Dreamer
+48. Arachnophobe
+49. Conflict-averse
+50. Optimist
