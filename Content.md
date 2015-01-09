@@ -8,6 +8,7 @@
 8. Introvert
 9. Bookworm
 10. Consumer
+11. Anxiety Sufferer
 12. Caffeine Addict
 13. Homebody
 14. Animal Lover
